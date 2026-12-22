@@ -2,7 +2,7 @@
   "product": [
     {
       "productName": "Cosign",
-      "productOverview": "Cosign is an easy-to-use solution for signing and verify artifacts and containers.",
+      "productOverview": "Cosign is an easy-to-use solution for signing and verifying artifacts and containers.",
       "productCTALink": "https://github.com/sigstore/cosign",
       "productCTA": "View the repo"
     },
